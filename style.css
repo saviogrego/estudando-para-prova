@@ -1,0 +1,115 @@
+header {
+    background-color:rgb(28, 107, 252);
+    text-align: center;
+    padding: 20px;
+}
+
+header p{
+    font-size: 22px;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh; /* Ocupa 100% da altura da "Viewport" (tela) */
+}
+
+p.rodapetxt {
+    padding: 40px;
+}
+
+
+nav {
+    background-color: cornflowerblue;
+    text-align: center;
+    padding: 30px;
+}
+
+footer {
+    text-align: center;
+    background-color: rgb(78, 78, 78);
+    font-size: 15px;
+    /*padding: 15px;*/
+    margin-top: auto;
+}
+
+h3.menu {
+    padding-top: 80px;
+    padding-left: 100px;
+}
+
+p.menu {
+    padding-left:100px;
+    padding-bottom: 80px;
+}
+.container-hyper {
+  /* Estilo da "Caixa" */
+  width: 300px;
+  height: 450px;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  background-color: #ebebeb;
+  
+  /* Organização dos itens (Igual ao Column do Flutter) */
+  display: flex;
+  flex-direction: column;
+  align-items: center; /* Centraliza os itens horizontalmente */
+  text-align: center;  /* Centraliza o texto */
+}
+
+.container-hyper img {
+    width: 200px;       /* Garante que as imagens tenham tamanho similar */
+    height: 180px;
+    object-fit: contain;    /* Não deixa a imagem esticar estranho */
+    margin-bottom: 20px;
+}
+
+.container-hyper h1 {
+  font-size: 24px;
+  margin-bottom: 20px;
+  color: #333;
+}
+
+.container-hyper p {
+  color: #666;
+  line-height: 1.5;
+}
+
+/* Remove o sublinhado e mantém a cor do texto preta/cinza */
+/* Isso ataca especificamente os textos dentro do link do container */
+a .container-hyper h3, 
+a .container-hyper p {
+    color: #333 !important; /* O !important garante que o azul do link morra aqui */
+    text-decoration: none;
+    padding: 10px; /* Reduzi o padding para não empurrar tudo para fora da caixa */
+}
+
+/* Tira o sublinhado de TODOS os links da página */
+a, a:hover {
+    text-decoration: none !important;
+}
+
+/* Garante que os textos dentro do seu container não fiquem sublinhados */
+.container-hyper h3, 
+.container-hyper p {
+    text-decoration: none !important;
+}
+
+/* Opcional: Efeito visual ao passar o mouse (Hover) */
+.container-hyper:hover {
+    background-color: #f0f0f0;
+    transform: scale(1.02);
+    transition: 0.3s;
+}
+
+footer p{
+    color: white;
+}
+
+nav a{
+    font-size: 24px;
+    color: black;
+    padding: 30px;
+    text-decoration: none;
+}
